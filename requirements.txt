@@ -1,0 +1,9 @@
+openai
+faiss-cpu
+langchain
+python-dotenv
+pdfplumber
+python-docx
+sentence-transformers
+spacy
+tqdm
